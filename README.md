@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=660&lines=Laravel+%C2%B7+Vue+%C2%B7+Nuxt+%C2%B7+React+%C2%B7+Next.js;Web+products+end+to+end%2C+from+API+to+UI;Desktop+apps+in+Rust%2C+Android+in+Kotlin;Code+merged+in+Vuetify%2C+Symfony%2C+Zod%2C+Umami" alt="Laravel, Vue, Nuxt, React, Next.js. Web products end to end. Desktop apps in Rust, Android in Kotlin.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=660&lines=Vue+%C2%B7+Nuxt+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Laravel;Web+products+end+to+end%2C+from+API+to+UI;Desktop+apps+in+Rust%2C+Android+in+Kotlin;Code+merged+in+Vuetify%2C+Symfony%2C+Zod%2C+Umami" alt="Vue, Nuxt, React, Next.js, Laravel. Web products end to end. Desktop apps in Rust, Android in Kotlin.">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://www.instagram.com/i_am_ismoil_07/"><img src="https://img.shields.io/badge/Instagram-i__am__ismoil__07-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-I build web products end to end: Laravel and PostgreSQL on the back end, Vue, Nuxt, React and Next.js on the front end, Docker and Nginx in production. In my own time I write desktop software in Rust, Android apps in Kotlin and small tools for Linux.
+I build web products end to end: Vue, Nuxt, React and Next.js on the front end, Laravel and PostgreSQL on the back end, Docker and Nginx in production. In my own time I write desktop software in Rust, Android apps in Kotlin and small tools for Linux.
 
 ## Experience
 
