@@ -24,10 +24,12 @@ I build web products end to end: Laravel and PostgreSQL on the back end, Vue, Nu
 
 ## GitHub in numbers
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="429 merged pull requests, 15 open-source projects with my code, 300k+ GitHub stars across those projects, 2,000+ contributions in 2026">
-</picture>
+<p align="center">
+  <img src="https://img.shields.io/badge/merged_pull_requests-429-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="429 merged pull requests">
+  <img src="https://img.shields.io/badge/open--source_projects_with_my_code-15-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="15 open-source projects with my code">
+  <img src="https://img.shields.io/badge/their_GitHub_stars-300k+-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="300k+ GitHub stars across those projects">
+  <img src="https://img.shields.io/badge/contributions_in_2026-2,000+-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="2,000+ contributions in 2026">
+</p>
 
 ## Tech I work with
 
@@ -53,26 +55,24 @@ I build web products end to end: Laravel and PostgreSQL on the back end, Vue, Nu
 
 </details>
 
-## Amberflip
+## Projects
 
-[**Amberflip**](https://amberflip.com) is my own product: an offline file converter and editor for Windows, macOS and Linux, written in Rust. It converts, compresses and edits pictures, video, sound, PDFs and documents on your computer, and nothing is uploaded.
+### Products and work (private repositories)
 
-<img src="https://skillicons.dev/icons?i=rust,cloudflare,workers,astro" height="28" alt="Rust, Cloudflare, Workers, Astro">
+| Project | What I built | Stack |
+|---|---|---|
+| **[Amberflip](https://amberflip.com)** <br> <img src="https://img.shields.io/badge/private-repo-6e7681?style=flat-square&logo=github&logoColor=white" alt="private repository"> | My own product: an offline file converter and editor for Windows, macOS and Linux. The desktop app, the licence server and the website, plus an [MCP server](https://github.com/ismoil77/amberflip-mcp) for Claude, Cursor and VS Code and [videos](https://www.youtube.com/@amberflip) | <img src="https://skillicons.dev/icons?i=rust,cloudflare,workers,astro,js" height="26" alt=""> <br> <sub>egui · wgpu · Cloudflare D1, KV, R2 · Paddle</sub> |
+| **CRM for wholesale distribution** <br> <img src="https://img.shields.io/badge/private-repo-6e7681?style=flat-square&logo=github&logoColor=white" alt="private repository"> | CRM and accounting: stock by batches, sales on credit, payments, cash desks, packing, labels, Telegram. 390+ merged pull requests | <img src="https://skillicons.dev/icons?i=laravel,php,postgres,vue,ts,vite,tailwind,docker,nginx" height="26" alt=""> <br> <sub>JSON:API · Sanctum · shadcn-vue · Pinia Colada · Playwright</sub> |
+| **Map platform at Jurat inc** <br> <img src="https://img.shields.io/badge/private-repo-6e7681?style=flat-square&logo=github&logoColor=white" alt="private repository"> | A web platform with interactive maps and large modules, built end to end | <img src="https://skillicons.dev/icons?i=laravel,php,nuxt,vue,ts,tailwind" height="26" alt=""> <br> <sub>OpenLayers · Reverb · Typesense · TanStack · Unovis</sub> |
+| **[jurat.org](https://jurat.org)** <br> <img src="https://img.shields.io/badge/private-repo-6e7681?style=flat-square&logo=github&logoColor=white" alt="private repository"> | Took part in building the company website and its admin panel | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind" height="26" alt=""> <br> <sub>next-intl · Three.js · TanStack Router · MapLibre · Tiptap</sub> |
 
-[Website](https://amberflip.com) · [MCP server for Claude, Cursor and VS Code](https://github.com/ismoil77/amberflip-mcp) · [Videos](https://www.youtube.com/@amberflip)
-
-## My projects
+### Open-source tools
 
 | Project | What it does | Built with |
 |---|---|---|
 | [claude-paste-thumb](https://github.com/ismoil77/claude-paste-thumb) | A Claude Code mod that shows a thumbnail of every pasted image above the prompt | <img src="https://skillicons.dev/icons?i=ts" height="22" alt="TypeScript"> |
 | [sortshots](https://github.com/ismoil77/sortshots) | Sorts screenshots into topic folders with a local model, fully offline | <img src="https://skillicons.dev/icons?i=python" height="22" alt="Python"> |
-| [omarchy-ai-limits](https://github.com/ismoil77/omarchy-ai-limits) | Claude, Codex and Gemini usage limits in the Omarchy bar | <img src="https://skillicons.dev/icons?i=qt,python" height="22" alt="Qt, Python"> |
-| [omarchy-rtk](https://github.com/ismoil77/omarchy-rtk) | Tokens saved by rtk, in the Omarchy bar | <img src="https://skillicons.dev/icons?i=qt,python" height="22" alt="Qt, Python"> |
-| [omarchy-cooling](https://github.com/ismoil77/omarchy-cooling) | Fans and temperatures in the Omarchy bar | <img src="https://skillicons.dev/icons?i=qt,python" height="22" alt="Qt, Python"> |
-| [omarchy-memory](https://github.com/ismoil77/omarchy-memory) | RAM, swap and top processes in the Omarchy bar | <img src="https://skillicons.dev/icons?i=qt,bash" height="22" alt="Qt, Bash"> |
-| [omarchy-dotfiles](https://github.com/ismoil77/omarchy-dotfiles) | Dotfiles sync with chezmoi from the Omarchy bar | <img src="https://skillicons.dev/icons?i=qt,bash" height="22" alt="Qt, Bash"> |
-| [omarchy-widget-kit](https://github.com/ismoil77/omarchy-widget-kit) | Shared parts for Omarchy bar widgets | <img src="https://skillicons.dev/icons?i=qt,js" height="22" alt="Qt, JavaScript"> |
+| [omarchy-ai-limits](https://github.com/ismoil77/omarchy-ai-limits), [omarchy-rtk](https://github.com/ismoil77/omarchy-rtk), [omarchy-cooling](https://github.com/ismoil77/omarchy-cooling), [omarchy-memory](https://github.com/ismoil77/omarchy-memory), [omarchy-dotfiles](https://github.com/ismoil77/omarchy-dotfiles), [omarchy-widget-kit](https://github.com/ismoil77/omarchy-widget-kit) | Widgets for the Omarchy Linux desktop bar: AI usage limits, saved tokens, fans and temperatures, memory, dotfiles sync | <img src="https://skillicons.dev/icons?i=qt,python,js,bash" height="22" alt="Qt, Python, JavaScript, Bash"> |
 
 ## Open source
 
@@ -97,26 +97,26 @@ My code is merged into **15 open-source projects with over 300,000 GitHub stars 
 </p>
 
 <details>
-<summary><b>What exactly I changed</b> (click to open)</summary>
+<summary><b>What I did in each project</b> (click to open)</summary>
 <br>
 
-| Project | Change |
-|---|---|
-| [vue-js-cron](https://github.com/abichinger/vue-js-cron) | Support for the `L` and `W` day-of-month values ([#94](https://github.com/abichinger/vue-js-cron/pull/94)), Vuetify 4 support ([#106](https://github.com/abichinger/vue-js-cron/pull/106)), a CI check for missing translations ([#102](https://github.com/abichinger/vue-js-cron/pull/102)), no fallback to English inside translated expressions ([#99](https://github.com/abichinger/vue-js-cron/pull/99)), docs ([#96](https://github.com/abichinger/vue-js-cron/pull/96), [#97](https://github.com/abichinger/vue-js-cron/pull/97)), Tajik locale ([#95](https://github.com/abichinger/vue-js-cron/pull/95)) |
-| [cRonstrue](https://github.com/bradymholt/cRonstrue) | Clearer descriptions for steps that do not divide the field evenly ([#409](https://github.com/bradymholt/cRonstrue/pull/409)), Tajik locale ([#407](https://github.com/bradymholt/cRonstrue/pull/407)) |
-| [Zod](https://github.com/colinhacks/zod) | Tajik locale for validation errors, released in [v4.6.1](https://github.com/colinhacks/zod/releases/tag/v4.6.1) ([#6581](https://github.com/colinhacks/zod/pull/6581)) |
-| [Vuetify](https://github.com/vuetifyjs/vuetify) | Tajik locale for all components ([#23435](https://github.com/vuetifyjs/vuetify/pull/23435)) |
-| [Umami](https://github.com/umami-software/umami) | Tajik locale for the analytics dashboard ([#4814](https://github.com/umami-software/umami/pull/4814)) |
-| [Filament](https://github.com/filamentphp/filament) | Completed the Tajik locale: panels, forms, tables, actions, notifications, released in [v5.12.1](https://github.com/filamentphp/filament/releases/tag/v5.12.1) and [v4.17.1](https://github.com/filamentphp/filament/releases/tag/v4.17.1) ([#21106](https://github.com/filamentphp/filament/pull/21106)) |
-| [Symfony](https://github.com/symfony/symfony) | Tajik messages for the Validator, Form and Security components ([#68412](https://github.com/symfony/symfony/pull/68412)) |
-| [Quasar](https://github.com/quasarframework/quasar) | Tajik language pack, released in [v2.36.0](https://github.com/quasarframework/quasar/releases/tag/quasar-v2.36.0) ([#18607](https://github.com/quasarframework/quasar/pull/18607)) |
-| [Select2](https://github.com/select2/select2) | Tajik locale ([#6514](https://github.com/select2/select2/pull/6514)) |
-| [ApexCharts](https://github.com/apexcharts/apexcharts.js) | Tajik locale, released in [v8.10.0](https://github.com/apexcharts/apexcharts.js/releases/tag/v8.10.0) ([#5446](https://github.com/apexcharts/apexcharts.js/pull/5446)) |
-| [PrimeLocale](https://github.com/primefaces/primelocale) | Tajik locale for PrimeVue, PrimeReact and PrimeNG, released in 2.8.0 ([#280](https://github.com/primefaces/primelocale/pull/280)) |
-| [Astro Starlight](https://github.com/withastro/starlight) | Tajik UI strings, released in [0.43.2](https://github.com/withastro/starlight/releases/tag/%40astrojs%2Fstarlight%400.43.2) ([#4441](https://github.com/withastro/starlight/pull/4441)) |
-| [Laravel-Lang](https://github.com/Laravel-Lang/lang) | Rewrote machine-made Tajik validation messages ([#8381](https://github.com/Laravel-Lang/lang/pull/8381), [#8384](https://github.com/Laravel-Lang/lang/pull/8384), [#8385](https://github.com/Laravel-Lang/lang/pull/8385), [#8392](https://github.com/Laravel-Lang/lang/pull/8392)) |
-| [rc-pagination](https://github.com/react-component/pagination) (Ant Design) | Tajik locale ([#731](https://github.com/react-component/pagination/pull/731)) |
-| [HumanizeDuration.js](https://github.com/EvanHahn/HumanizeDuration.js) | Tajik language, released in 3.36.0 ([#249](https://github.com/EvanHahn/HumanizeDuration.js/pull/249)) |
+| | Project | Stars | What I did | Pull requests |
+|:-:|---|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=vue,ts" height="24" alt=""> | [**vue-js-cron**](https://github.com/abichinger/vue-js-cron) |  | Support for the `L` and `W` day-of-month values, Vuetify 4 support, a CI check for missing strings, docs, one more language | [#94](https://github.com/abichinger/vue-js-cron/pull/94) [#106](https://github.com/abichinger/vue-js-cron/pull/106) [#102](https://github.com/abichinger/vue-js-cron/pull/102) [#99](https://github.com/abichinger/vue-js-cron/pull/99) [#96](https://github.com/abichinger/vue-js-cron/pull/96) [#97](https://github.com/abichinger/vue-js-cron/pull/97) [#95](https://github.com/abichinger/vue-js-cron/pull/95) |
+| <img src="https://skillicons.dev/icons?i=ts" height="24" alt=""> | [**cRonstrue**](https://github.com/bradymholt/cRonstrue) | ⭐ 1.6k | Clearer descriptions for steps that do not divide the field evenly, and one more output language | [#409](https://github.com/bradymholt/cRonstrue/pull/409) [#407](https://github.com/bradymholt/cRonstrue/pull/407) |
+| <img src="https://skillicons.dev/icons?i=ts" height="24" alt=""> | [**Zod**](https://github.com/colinhacks/zod) | ⭐ 44.6k | A new language for validation error messages, shipped in [v4.6.1](https://github.com/colinhacks/zod/releases/tag/v4.6.1) | [#6581](https://github.com/colinhacks/zod/pull/6581) |
+| <img src="https://skillicons.dev/icons?i=vue,ts" height="24" alt=""> | [**Vuetify**](https://github.com/vuetifyjs/vuetify) | ⭐ 41k | Extended the component framework's i18n with a new language for every component | [#23435](https://github.com/vuetifyjs/vuetify/pull/23435) |
+| <img src="https://skillicons.dev/icons?i=nextjs,ts" height="24" alt=""> | [**Umami**](https://github.com/umami-software/umami) | ⭐ 40.6k | A new interface language for the analytics dashboard | [#4814](https://github.com/umami-software/umami/pull/4814) |
+| <img src="https://skillicons.dev/icons?i=laravel,php" height="24" alt=""> | [**Filament**](https://github.com/filamentphp/filament) | ⭐ 32.7k | Completed i18n across panels, forms, tables, actions and notifications, shipped in [v5.12.1](https://github.com/filamentphp/filament/releases/tag/v5.12.1) and [v4.17.1](https://github.com/filamentphp/filament/releases/tag/v4.17.1) | [#21106](https://github.com/filamentphp/filament/pull/21106) |
+| <img src="https://skillicons.dev/icons?i=php" height="24" alt=""> | [**Symfony**](https://github.com/symfony/symfony) | ⭐ 31.5k | Messages for the Validator, Form and Security components | [#68412](https://github.com/symfony/symfony/pull/68412) |
+| <img src="https://skillicons.dev/icons?i=vue,js" height="24" alt=""> | [**Quasar**](https://github.com/quasarframework/quasar) | ⭐ 27.2k | A new language pack for all components, shipped in [v2.36.0](https://github.com/quasarframework/quasar/releases/tag/quasar-v2.36.0) | [#18607](https://github.com/quasarframework/quasar/pull/18607) |
+| <img src="https://skillicons.dev/icons?i=jquery,js" height="24" alt=""> | [**Select2**](https://github.com/select2/select2) | ⭐ 25.9k | A new language for the searchable select widget | [#6514](https://github.com/select2/select2/pull/6514) |
+| <img src="https://skillicons.dev/icons?i=js,ts" height="24" alt=""> | [**ApexCharts**](https://github.com/apexcharts/apexcharts.js) | ⭐ 15.2k | Chart locale for months, days and the toolbar, shipped in [v8.10.0](https://github.com/apexcharts/apexcharts.js/releases/tag/v8.10.0) | [#5446](https://github.com/apexcharts/apexcharts.js/pull/5446) |
+| <img src="https://skillicons.dev/icons?i=vue,react,angular" height="24" alt=""> | [**PrimeLocale**](https://github.com/primefaces/primelocale) | ⭐ 35k | One locale shared by PrimeVue, PrimeReact and PrimeNG, shipped in 2.8.0 | [#280](https://github.com/primefaces/primelocale/pull/280) |
+| <img src="https://skillicons.dev/icons?i=astro,ts" height="24" alt=""> | [**Astro Starlight**](https://github.com/withastro/starlight) | ⭐ 9.7k | Interface strings for documentation sites, shipped in [0.43.2](https://github.com/withastro/starlight/releases/tag/%40astrojs%2Fstarlight%400.43.2) | [#4441](https://github.com/withastro/starlight/pull/4441) |
+| <img src="https://skillicons.dev/icons?i=laravel,php" height="24" alt=""> | [**Laravel-Lang**](https://github.com/Laravel-Lang/lang) | ⭐ 7.8k | Replaced machine-made validation messages with accurate ones | [#8381](https://github.com/Laravel-Lang/lang/pull/8381) [#8384](https://github.com/Laravel-Lang/lang/pull/8384) [#8385](https://github.com/Laravel-Lang/lang/pull/8385) [#8392](https://github.com/Laravel-Lang/lang/pull/8392) |
+| <img src="https://skillicons.dev/icons?i=react,ts" height="24" alt=""> | [**rc-pagination**](https://github.com/react-component/pagination) |  | Pagination locale used by Ant Design | [#731](https://github.com/react-component/pagination/pull/731) |
+| <img src="https://skillicons.dev/icons?i=js" height="24" alt=""> | [**HumanizeDuration.js**](https://github.com/EvanHahn/HumanizeDuration.js) | ⭐ 1.7k | A new output language, shipped in 3.36.0 | [#249](https://github.com/EvanHahn/HumanizeDuration.js/pull/249) |
 
 In review: a `useVModel` fix in [VueUse](https://github.com/vueuse/vueuse/pull/5631) and reactive locale props in [vue-js-cron](https://github.com/abichinger/vue-js-cron/pull/105).
 
