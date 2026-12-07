@@ -31,15 +31,9 @@ I build web products end to end: Laravel and PostgreSQL on the back end, Vue, Nu
 
 ## Tech I work with
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,postgres,docker,nginx,cloudflare,workers&perline=9" alt="PHP, Laravel, Node.js, Express, PostgreSQL, Docker, Nginx, Cloudflare, Workers"><br>
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxt,pinia,react,nextjs,redux,tailwind,sass,mui,astro,vite&perline=13" alt="TypeScript, JavaScript, Vue, Nuxt, Pinia, React, Next.js, Redux, Tailwind CSS, Sass, Material UI, Astro, Vite"><br>
-  <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,python,qt,linux,arch,bash,git,github,vitest&perline=11" alt="Rust, Kotlin, Android Studio, Python, Qt, Linux, Arch Linux, Bash, Git, GitHub, Vitest">
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" width="100%" alt="Everything I have worked with, scrolling: Laravel and its ecosystem, Vue and React ecosystems, Rust, Kotlin, Python, Cloudflare and tooling">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logos-dark.svg">
+  <img src="assets/logos-light.svg" width="100%" alt="PHP, Laravel, Node.js, Express, PostgreSQL, SQLite, Docker, Nginx, Cloudflare, Workers, Rust, Kotlin, Android, Python, Qt, Linux, Arch, Bash, TypeScript, JavaScript, HTML, CSS, Vue, Nuxt, Pinia, React, Next.js, Redux, Tailwind CSS, Sass, Material UI, styled-components, Astro, Vite, Vitest, Git, GitHub, GitHub Actions, npm, pnpm">
 </picture>
 
 <details>
