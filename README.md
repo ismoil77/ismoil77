@@ -26,7 +26,7 @@ I build web products end to end: Vue, Nuxt, React and Next.js on the front end, 
 
 <p align="center">
   <img src="https://img.shields.io/badge/merged_pull_requests-429-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="429 merged pull requests">
-  <img src="https://img.shields.io/badge/open--source_projects_with_my_code-15-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="15 open-source projects with my code">
+  <img src="https://img.shields.io/badge/open--source_projects_with_my_code-16-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="16 open-source projects with my code">
   <img src="https://img.shields.io/badge/their_GitHub_stars-300k+-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="300k+ GitHub stars across those projects">
   <img src="https://img.shields.io/badge/contributions_in_2026-2,000+-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="2,000+ contributions in 2026">
 </p>
@@ -82,9 +82,10 @@ I build web products end to end: Vue, Nuxt, React and Next.js on the front end, 
 
 ## Open source
 
-My code is merged into **15 open-source projects with over 300,000 GitHub stars together**.
+My code is merged into **16 open-source projects with over 400,000 GitHub stars together**.
 
 <p>
+  <a href="https://github.com/mui/material-ui/pull/49908"><img src="https://img.shields.io/badge/Material%20UI-99.5k%E2%98%85-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI"></a>
   <a href="https://github.com/colinhacks/zod"><img src="https://img.shields.io/badge/Zod-44.6k%E2%98%85-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"></a>
   <a href="https://github.com/vuetifyjs/vuetify/pull/23435"><img src="https://img.shields.io/badge/Vuetify-41k%E2%98%85-1867C0?style=flat-square&logo=vuetify&logoColor=white" alt="Vuetify"></a>
   <a href="https://github.com/umami-software/umami/pull/4814"><img src="https://img.shields.io/badge/Umami-40.6k%E2%98%85-000000?style=flat-square&logo=umami&logoColor=white" alt="Umami"></a>
@@ -108,6 +109,7 @@ My code is merged into **15 open-source projects with over 300,000 GitHub stars 
 
 | | Project | Stars | What I did | Pull requests |
 |:-:|---|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=react,ts" height="24" alt=""> | [**Material UI**](https://github.com/mui/material-ui) | ⭐ 99.5k | A new theme locale for every component that has built-in text (Breadcrumbs, TablePagination, Rating, Autocomplete, Alert, Pagination), with locale-aware number formatting through `buildFormatNumber`, exported from `@mui/material/locale`, covered by the locale test and listed in the docs | [#49908](https://github.com/mui/material-ui/pull/49908) |
 | <img src="https://skillicons.dev/icons?i=vue,ts" height="24" alt=""> | [**vue-js-cron**](https://github.com/abichinger/vue-js-cron) |  | Support for the `L` and `W` day-of-month values, Vuetify 4 support, a CI check for missing strings, docs, one more language | [#94](https://github.com/abichinger/vue-js-cron/pull/94) [#106](https://github.com/abichinger/vue-js-cron/pull/106) [#102](https://github.com/abichinger/vue-js-cron/pull/102) [#99](https://github.com/abichinger/vue-js-cron/pull/99) [#96](https://github.com/abichinger/vue-js-cron/pull/96) [#97](https://github.com/abichinger/vue-js-cron/pull/97) [#95](https://github.com/abichinger/vue-js-cron/pull/95) |
 | <img src="https://skillicons.dev/icons?i=ts" height="24" alt=""> | [**cRonstrue**](https://github.com/bradymholt/cRonstrue) | ⭐ 1.6k | Clearer descriptions for steps that do not divide the field evenly, and one more output language | [#409](https://github.com/bradymholt/cRonstrue/pull/409) [#407](https://github.com/bradymholt/cRonstrue/pull/407) |
 | <img src="https://skillicons.dev/icons?i=ts" height="24" alt=""> | [**Zod**](https://github.com/colinhacks/zod) | ⭐ 44.6k | A new language for validation error messages, shipped in [v4.6.1](https://github.com/colinhacks/zod/releases/tag/v4.6.1) | [#6581](https://github.com/colinhacks/zod/pull/6581) |
