@@ -27,7 +27,7 @@ I build web products end to end: Vue, Nuxt, React and Next.js on the front end, 
 <p align="center">
   <img src="https://img.shields.io/badge/merged_pull_requests-429-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="429 merged pull requests">
   <img src="https://img.shields.io/badge/open--source_projects_with_my_code-16-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="16 open-source projects with my code">
-  <img src="https://img.shields.io/badge/their_GitHub_stars-300k+-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="300k+ GitHub stars across those projects">
+  <img src="https://img.shields.io/badge/their_GitHub_stars-400k+-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="400k+ GitHub stars across those projects">
   <img src="https://img.shields.io/badge/contributions_in_2026-2,000+-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="2,000+ contributions in 2026">
 </p>
 
