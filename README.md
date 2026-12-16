@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ismoilvakhidov/"><img src="https://img.shields.io/badge/LinkedIn-ismoilvakhidov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://gitlab.com/IsmoilVakhidov"><img src="https://img.shields.io/badge/GitLab-IsmoilVakhidov-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"></a>
   <a href="https://amberflip.com"><img src="https://img.shields.io/badge/Amberflip-amberflip.com-F59E0B?style=for-the-badge&logoColor=white" alt="amberflip.com"></a>
   <a href="https://www.youtube.com/@amberflip"><img src="https://img.shields.io/badge/YouTube-@amberflip-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/i_am_ismoil_07/"><img src="https://img.shields.io/badge/Instagram-i__am__ismoil__07-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
